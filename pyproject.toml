@@ -1,0 +1,32 @@
+[project]
+name = "tesla-financial-qa"
+version = "0.1.0"
+description = "Tesla跨年财报智能问答系统 - Multi-year financial report Q&A system"
+requires-python = ">=3.10"
+dependencies = [
+    "pdfplumber>=0.11.0",
+    "chromadb>=0.5.0",
+    "dashscope>=1.20.0",
+    "rank-bm25>=0.2.2",
+    "streamlit>=1.35.0",
+    "langgraph>=1.0.0",
+    "langchain>=1.0.0",
+    "langchain-core>=1.0.0",
+    "openai>=1.0.0",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.0.0",
+    "tiktoken>=0.7.0",
+    "numpy>=1.24.0",
+    "jieba>=0.42.1",
+    "requests>=2.31.0",
+    "beautifulsoup4>=4.12.0",
+    "lxml>=5.0.0",
+    "rich>=13.0.0",
+]
+
+[project.scripts]
+tesla-qa = "src.cli:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
